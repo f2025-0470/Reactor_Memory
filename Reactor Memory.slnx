@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Reactor Memory/Reactor Memory.vcxproj" Id="cd7a7544-fd53-42ed-b20b-84ce2f154438" />
+</Solution>
